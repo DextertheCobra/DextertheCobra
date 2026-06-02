@@ -1,22 +1,20 @@
 <div align="center">
 
-<!-- SECTION 1: HERO BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sudharsun%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Vibe%20Coder%20%7C%20Cybersecurity%20Enthusiast%20%7C%20Network%20Tinkerer&descAlignY=62&descSize=16" width="100%"/>
 
-<!-- SECTION 2: TYPING HEADER -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Sudharsun+%F0%9F%91%8B;Vibe+Coder+%7C+Security+Researcher;Building+things+that+matter+%F0%9F%9A%80;Tech+Speaker+%26+Open-Source+Explorer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Sudharsun+%F0%9F%91%8B;Vibe+Coder+%7C+Security+Researcher+%F0%9F%94%90;Building+things+that+matter+%F0%9F%9A%80;Tech+Speaker+%26+Open-Source+Explorer+%F0%9F%8C%90" alt="Typing SVG" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sudharsun.dev-70A5FD?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://sudharsun.dev)
-[![Email](https://img.shields.io/badge/Email-Sudharsun9944%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sudharsun9944@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Coimbatore%2C%20Tamil%20Nadu-38BDF8?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Coimbatore,Tamil+Nadu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sudharsun.dev-70A5FD?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://dexterthecobra.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sudharsun--r-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudharsun-r-340941281)
+[![Instagram](https://img.shields.io/badge/Instagram-@_the.dexter._-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_the.dexter._/)
+[![Email](https://img.shields.io/badge/Email-sudharsun9944@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudharsun9944@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/9944467382)
 
 </div>
 
 ---
-
-<!-- SECTION 3: CODE-BLOCK ABOUT ME -->
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
@@ -28,6 +26,7 @@
 
 class Sudharsun:
     name        = "Sudharsun R"
+    alias       = "DextertheCobra 🐍"
     location    = "Coimbatore, Tamil Nadu 🇮🇳"
     degree      = "M.Sc. Information Technology (2026)"
     college     = "Hindusthan College of Arts & Science"
@@ -37,6 +36,7 @@ class Sudharsun:
         "Cybersecurity 🔐",
         "Networking 🌐",
         "UI/UX Design 🎨",
+        "Python 🐍",
     ]
 
     currently_learning = [
@@ -45,7 +45,14 @@ class Sudharsun:
         "QR-Based Auth Systems",
     ]
 
-    fun_fact = "I built an emergency beacon on paper 📡"
+    hobbies = [
+        "Gaming 🎮",
+        "Photography 📷",
+        "Gym 🏋️",
+        "Music 🎵",
+    ]
+
+    fun_fact = "I designed an SOS emergency beacon on paper 📡"
 
     def motto(self):
         return "Build boldly. Break securely. Repeat."
@@ -59,13 +66,11 @@ print(me.motto())
 
 ---
 
-<!-- SECTION 4: TECH BADGES -->
-
 <div align="center">
 
 ### 🛠️ Tech Stack
 
-**Languages**
+**Languages & Scripting**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -93,154 +98,136 @@ print(me.motto())
 
 ---
 
-<!-- SECTION 5: FEATURED PROJECTS -->
-
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📸 Automated Attendance Monitoring System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Type-Academic%20Project-70A5FD?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Stack-QR%20%7C%20Network%20Auth-38BDF8?style=flat-square"/>
-      </p>
-      <p>
-        A smart attendance system that eliminates proxy attendance using <strong>QR code scanning</strong> combined with <strong>network-based validation</strong>. Session-specific QR codes are regenerated per class, validated against the device's network authorization for real-time, tamper-proof tracking.
-      </p>
-      <p align="center">
-        🔒 <em>Anti-proxy</em> &nbsp;|&nbsp; ⚡ <em>Real-time tracking</em> &nbsp;|&nbsp; 🌐 <em>Network auth</em>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🆘 ResQCard — Emergency Beacon</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Type-Research%20Paper-F472B6?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Tech-Magnetic%20Induction-FB923C?style=flat-square"/>
-      </p>
-      <p>
-        A credit-card-sized emergency beacon using <strong>Magnetic Induction (MI)</strong> to transmit SOS signals through soil, rubble, and concrete — where GPS fails. Sender-receiver architecture effective at <strong>10–15 m in dry soil</strong>, outperforming GPS in cost and portability.
-      </p>
-      <p align="center">
-        📡 <em>MI-based SOS</em> &nbsp;|&nbsp; 🪨 <em>Works through rubble</em> &nbsp;|&nbsp; 💳 <em>Card-sized</em>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- SECTION 6: GITHUB STATS -->
+<div align="center">
 
 ### 📊 GitHub Stats
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sudharsun&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=12"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudharsun&layout=compact&langs_count=8&theme=tokyonight&border_radius=12"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=sudharsun&theme=tokyonight&border_radius=12&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+<a href="https://github.com/DextertheCobra">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DextertheCobra&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+</a>
+<a href="https://github.com/DextertheCobra">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DextertheCobra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+</a>
 
 </div>
 
 ---
 
-<!-- SECTION 7: ACTIVITY GRAPH -->
+<div align="center">
+
+### 🔥 Streak Stats
+
+<img src="https://streak-stats.demolab.com?user=DextertheCobra&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<div align="center">
 
 ### 📈 Contribution Graph
 
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sudharsun&theme=tokyo-night&radius=12&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DextertheCobra&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-<!-- SECTION 8: ACHIEVEMENTS & LEADERSHIP -->
+<div align="center">
 
-### 🏆 Achievements & Leadership
+### 🏅 Trophy Wall
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=DextertheCobra&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+### 💼 Work Experience
+
+<details>
+<summary><strong>🏛️ TechBoot Association &nbsp;·&nbsp; President &nbsp;·&nbsp; 2024 – 2026 &nbsp;·&nbsp; Coimbatore, Tamil Nadu</strong></summary>
+
+<br/>
+
+> `Leadership` `Event Management` `Public Speaking` `Community Building`
+
+- 🎤 Led **workshops, hackathons, tech fests, and seminars** for the entire college tech community
+- 🎓 Coordinated **alumni guest lectures**, bridging industry professionals with students
+- 🗣️ Delivered tech talks at **multiple colleges** on Cybersecurity, Networking, Gaming, and AI
+- 📄 Presented research papers on **MI-based emergency communications** at academic conferences
+
+</details>
+
+---
+
+### 🚀 Featured Projects
 
 <div align="center">
 
-| 🎖️ Role | 🏛️ Organization | 💡 Impact |
+| 🗂️ Project | ⚙️ Stack | ✨ Highlights |
 |---|---|---|
-| **President** | TechBoot Association | Led workshops, hackathons, tech fests & alumni guest lectures |
-| **Tech Speaker** | Multiple Colleges | Delivered talks on Cybersecurity, Networking & AI |
-| **Paper Presenter** | Academic Conferences | Presented ResQCard research on MI-based emergency comms |
+| [📸 **Automated Attendance Monitoring System**](https://github.com/DextertheCobra) | Python · QR Code · Networking | Eliminates proxy attendance via session-specific QR + network-based validation; real-time tracking with network authorization checks |
+| [🆘 **ResQCard — Emergency Beacon**](https://github.com/DextertheCobra) | Magnetic Induction · Signal Design · Emergency Tech | Credit-card-sized SOS beacon using MI signals; works through soil, rubble & concrete; effective at **10–15 m** where GPS fails |
 
 </div>
 
 ---
 
-<!-- SECTION 9: EDUCATION -->
-
-### 🎓 Education
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  🎓  M.Sc. Information Technology               GPA: 8.0 / 10  │
-│      Hindusthan College of Arts and Science                     │
-│      Coimbatore  ·  Aug 2024 – May 2026                        │
-├─────────────────────────────────────────────────────────────────┤
-│  🎓  B.Sc. Information Technology               GPA: 7.03 / 10 │
-│      Dr. N.G.P. Arts and Science College                        │
-│      Coimbatore  ·  Jun 2020 – May 2023                        │
-└─────────────────────────────────────────────────────────────────┘
-```
-
----
-
-<!-- SECTION 10: CURRENT FOCUS -->
-
-### 🔭 Currently Working On
-
-- 🔐 Deepening expertise in **Threat Analysis & Phishing Detection**
-- 📡 Advancing the **ResQCard** research toward prototyping
-- 🌐 Exploring **network security** and zero-trust architectures
-- 🎨 Crafting polished UX with **Figma**
-
----
-
-<!-- SECTION 11: TROPHIES -->
-
-### 🏅 GitHub Trophies
+### 🏆 Achievements
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=sudharsun&theme=tokyonight&column=7&no-frame=true&margin-w=6)](https://github.com/ryo-ma/github-profile-trophy)
+| 🏅 | Achievement | Details |
+|---|---|---|
+| 🐍 | **GitHub Alias: DextertheCobra** | Active open-source profile with portfolio at sudharsun.dev |
+| 👑 | **President — TechBoot Association** | Led full tech club operations: hackathons, fests, workshops & seminars |
+| 🎤 | **Multi-College Tech Speaker** | Spoke on Cybersecurity, Networking, Gaming & AI across institutions |
+| 📄 | **Research Paper Presenter** | Presented ResQCard (MI Emergency Beacon) at academic conferences |
+| 🔐 | **Cybersecurity Practitioner** | Hands-on experience in Threat Analysis & Phishing Detection |
+| 🌐 | **Networking Specialist** | Network configuration, troubleshooting & infrastructure management |
 
 </div>
 
 ---
 
-<!-- SECTION 12: VISITOR COUNTER + PROFILE VIEWS -->
+### 🎓 Education & Currently Learning
+
+<div align="center">
+
+| 🎓 Degree | 🏛️ Institution | 📅 Year | 📊 Score |
+|---|---|---|---|
+| M.Sc. Information Technology | Hindusthan College of Arts and Science, Coimbatore | Aug 2024 – May 2026 | GPA: **8.0 / 10** |
+| B.Sc. Information Technology | Dr. N.G.P. Arts and Science College, Coimbatore | Jun 2020 – May 2023 | GPA: **7.03 / 10** |
+
+</div>
+
+```
+🔐 Cybersecurity     → Advanced Threat Analysis, Phishing Detection, Zero-Trust Architecture
+📡 Magnetic Induction → ResQCard Prototyping, MI Signal Propagation, Sender-Receiver Design
+🌐 Networking        → Network Security, Infrastructure Hardening, Protocol Analysis
+🎨 UI/UX Design      → Figma Prototyping, Canva Branding, User-Centered Layouts
+🐍 Python Dev        → QR Auth Systems, Automation Scripts, Security Tooling
+```
+
+---
+
+<div align="center">
 
 ### 👀 Profile Views
 
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=sudharsun&color=70A5FD&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-<!-- SECTION 13: FOOTER WAVE -->
-
-<div align="center">
+![Profile Views](https://komarev.com/ghpvc/?username=DextertheCobra&color=70A5FD&style=for-the-badge&label=PROFILE+VIEWS)
 
 ### 💬 Let's Connect & Build Together!
 
 > *"The quieter you become, the more you can hear — the network traffic, the threat vectors, and the signal in the noise."*
 
-[![Email](https://img.shields.io/badge/Say%20Hello-Sudharsun9944%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sudharsun9944@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Visit%20Portfolio-sudharsun.dev-70A5FD?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://sudharsun.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-70A5FD?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://dexterthecobra.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudharsun-r-340941281)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_the.dexter._/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/9944467382)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudharsun9944@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
